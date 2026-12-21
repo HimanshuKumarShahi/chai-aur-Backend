@@ -71,7 +71,7 @@ app.post("/api/login", async (req, res) => {
   try {
     await transporter.sendMail(mailOptions);
     console.log(`Email sent to ${email}`);
-    res.status(200).json({ message: "Login success, check Mailtrap!" });
+    res.status(200).json({ message: "Login success" });
   } catch (error) {
     console.error(error);
     res.status(500).json({ error: "Email bhejne me problem aayi" });
