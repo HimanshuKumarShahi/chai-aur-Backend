@@ -1,7 +1,6 @@
 import mongoose from "mongoose";
 
 const connectDB = async () => {
-  // If already connected, don't re-connect
   if (mongoose.connection.readyState >= 1) return;
 
   try {
